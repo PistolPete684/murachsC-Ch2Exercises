@@ -44,11 +44,12 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(12, 15);
+            this.label1.Location = new System.Drawing.Point(12, 20);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(90, 25);
             this.label1.TabIndex = 0;
             this.label1.Text = "Subtotal:";
+            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
@@ -60,6 +61,7 @@
             this.label2.Size = new System.Drawing.Size(199, 25);
             this.label2.TabIndex = 1;
             this.label2.Text = "Discount Percentage:";
+            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // label3
             // 
@@ -70,6 +72,7 @@
             this.label3.Size = new System.Drawing.Size(167, 25);
             this.label3.TabIndex = 2;
             this.label3.Text = "Discount Amount:";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // label4
             // 
@@ -80,6 +83,7 @@
             this.label4.Size = new System.Drawing.Size(62, 25);
             this.label4.TabIndex = 3;
             this.label4.Text = "Total:";
+            this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // txtSubtotal
             // 
@@ -157,6 +161,7 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
+            this.KeyPreview = true;
             this.Name = "frmInvoiceTotal";
             this.Text = "Invoice Total";
             this.ResumeLayout(false);

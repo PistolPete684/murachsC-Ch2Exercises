@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace invoiceTotalForm
 {
-    internal static class Program
+    internal static class Prog
     {
         /// <summary>
         /// The main entry point for the application.
